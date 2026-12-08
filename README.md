@@ -1,6 +1,6 @@
 
 Szenario 1 - Fragen:
-** Aufgabenverwaltung**
+
 1.1: 
 Was ist der Unterschied zwischen Working Directory, Staging Area und Repository?
 
@@ -85,6 +85,21 @@ Unser Zielbranch (in unserem Fall main) darf keine neuen Commits verglichen mit 
 5.3 Warum kann ein Branch nach einem erfolgreichen Merge gelöscht werden?
 Weil die Änderungen samt Commits nach einem erfolgreichen Merge in der neuen Branch gespeichert sind. Das Löschen eines alten Branches, welches keinen Zusatznutzen mehr bietet, sorgt für mehr Sauberkeit in der Repository.
 
+Szenario 6 - Fragen:
+
+
+6.1 Wann entsteht ein Merge-Konflikt?
+Wenn zwei Branche dieselbe Zeile einer Date unterschiedlich ändern und Git nicht entscheiden kann, welche der beiden Änderungen die richtige ist.
+
+6.2 Wie kennzeichnet Git widersprüchliche Änderungen?
+Mit <<<<<<<< HEAD ----------   feature-layout >>>>>>>>
+
+6.3 Wie kann ein Merge-Konflikt aufgelöst werden?
+Manuell ändern
+
+
+
+Szenario 7 - Fragen:
 
 
 
