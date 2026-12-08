@@ -40,8 +40,23 @@ Warum sind aussagekräftige Commit-Nachrichten wichtig?
  Szenario 3 - Fragen:
 
  3.1:
+Was ist der Unterschied zwischen git restore und git restore --staged?
 
- 
+git restore: Setzt die Datei auf den letzten Stand in der Staging Area (falls kein Stand in Staging Area vorhanden in der Commit Historie) zurück. Meine Änderungen werden dabei überschrieben.
+
+git restore --staged: Entfernt Datei aus Staging Area (git add wird zurückgesetzt)
+
+3.2:
+Welche Änderungen gehen beim Wiederherstellen einer Datei verloren?
+
+git restore: Alles was nach dem letzten commit geändert und nicht commited wurde, geht verloren.
+
+git restore --staged: Verliert keine Änderungen, hebt sie nur in der Staging Area auf.
+
+Szenario 4 - Fragen:
+
+4.1:
+
 
 
 
