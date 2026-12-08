@@ -8,3 +8,14 @@ Szenario 2:
 
 Klausur vorbereiten
 Klausur lernen
+
+
+
+
+
+
+
+-------
+
+Enwickler A (Original) programmiert etwas.--
+--------------
