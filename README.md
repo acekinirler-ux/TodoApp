@@ -141,3 +141,18 @@ git pull: Zieht den letzten Commit aus dem Server (Remote Repository) in meinen 
 9.3 Was passiert bei git push?
 
 Neue commits werden in das Remote Repository hochgeladen bzw. direkt gemerged. Wenn das Remote-Repository neue commits hat, die ich lokal (wd oder in meiner branch) nicht habe, muss ich zuerst einen pull ausführen, danach einen push.
+
+
+Szenario 10 - Fragen:
+
+10.1 Wie können mehrere Entwickler gleichzeitig an einem Projekt arbeiten?
+
+Jeder Entwickler klont das gemeinsame Remote-Repository und arbeitet in einem eigenen lokalen Repository, meist auf einem eigenen Feature-Branch. So stören sich die Änderungen nicht gegenseitig. Die Ergebnisse werden per git push auf das Remote-Repository übertragen und über Pull bzw. Merge Requests in den Hauptbranch integriert. 
+
+10.2 Welche Aufgabe haben Pull Requests bzw. Merge Requests?
+
+Pull Request: Anfrage, die Änderung eines Branches in eine andere zu übernehmen.
+
+10.3 Warum sollte der Hauptbranch möglichst stabil bleiben?
+Der Hauptbranch ist die Grundlage für alle weiteren Entwicklungen und meist auch für Releases. Der Main Branch ist sozusagen der Teil, bei dem man davon ausgehen kann, dass alle Funktionen fertig und fix sind. Andere Branchen dienen als Unterstützung, um bspw. Beta Funktionen zu bauen und später zu entscheiden, ob und wie man sie am besten in den main Branch aufnimmt.
+
