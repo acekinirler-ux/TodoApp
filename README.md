@@ -74,7 +74,16 @@ Welche Vorteile bietet die Entwicklung neuer Funktionen in eigenen Branches?
 - Parallele und unabhängige Bearbeitung der einzelnen Branches.
 - Historie bleibt dennoch übersichtlich, weil zusammengehörige Commits gebündelt sind.
 
+Szenario 5 - Fragen:
 
+5.1 Was passiert bei einem Merge?
+Änderungen eines Branches werden in den aktuellen Branch eingeführt. Wenn sich zwei BRanches unterschiedlich entwickelt haben (ist hier der Fall: main-branch hatte eine neuere Readme Datei und feature-priorities hatte die neuen Prioritäten in todo.txt), vergleich Git beide Stände und nimmt in beiden Branches die Änderungen mit ein in den Merge.
+
+5.2 Was versteht man unter einem Fast-Forward-Merge?
+Unser Zielbranch (in unserem Fall main) darf keine neuen Commits verglichen mit dem Quellbranch (feature-priorities) erhalten. Git nimmt dann die Änderungen des Quellbranches und fügt sie in die Zielbranch ein.
+
+5.3 Warum kann ein Branch nach einem erfolgreichen Merge gelöscht werden?
+Weil die Änderungen samt Commits nach einem erfolgreichen Merge in der neuen Branch gespeichert sind. Das Löschen eines alten Branches, welches keinen Zusatznutzen mehr bietet, sorgt für mehr Sauberkeit in der Repository.
 
 
 
