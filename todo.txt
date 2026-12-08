@@ -1,3 +1,11 @@
+Szenario 1:
+
 Einkaufen gehen
 Hausübung abgeben
 Zahnarzttermin vereinbaren
+
+Szenario 2:
+
+Klausur vorbereiten
+Klausur lernen
+
