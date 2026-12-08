@@ -115,3 +115,21 @@ git reset:
 Spult die Zeit mehr oder weniger bis zum gewünschten Commit zurück. Dadurch existieren ggf. alle Commits nach dem gewünschten Commit nicht mehr. Git reset verändert somit die Historie.
 
 
+Szenario 8 - Fragen:
+
+8.1 Wozu dient git stash?
+Nicht committete Änderungen (egal ob im wd oder in der Staging Area) können im Stash zwischengespeichert werden. Änderungen gehen nicht verloren.
+
+8.2 Wann ist Stashing sinnvoll?
+Für Szenarien, wie in dieser hier
+
+8.3 Unterschied zwischen git stash apply und git stash pop
+
+git stash apply: Stellt Änderungen wieder im wd oder in der Staging Area wider her, aber der Eintrag im Stash-Zwischenspeicher bleibt trotzdem erhalten.
+git stash pop: Löscht den Eintrag in stash und packt sie wieder in die Staging Area oder in den wd.
+
+Szenario 9 - Fragen:
+
+
+
+
