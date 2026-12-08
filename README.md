@@ -56,6 +56,23 @@ git restore --staged: Verliert keine Änderungen, hebt sie nur in der Staging Ar
 Szenario 4 - Fragen:
 
 4.1:
+Warum verwendet man Branches?
+
+Eigene Entwicklungslinie innerhalb des Repositories. Wird verwendet, um die main Branch nicht zu verändern.
+
+4.2:
+Was passiert mit den Dateien beim Wechsel zwischen Branches?
+
+Die Dateien im wd werden durch den Stand des neuen Branches ergänzt. 
+Die Commits der anderen Branches bleiben im Repository erhalten. Nicht committete Änderungen werden mitgenommen, sofern es keinen Konflikt gibt.
+
+4.3:
+Welche Vorteile bietet die Entwicklung neuer Funktionen in eigenen Branches?
+
+- Hauptbranch bleibt stabil und lauffähig.
+- Unfertige Änderungen stören Hauptbranch nicht
+- Parallele und unabhängige Bearbeitung der einzelnen Branches.
+- Historie bleibt dennoch übersichtlich, weil zusammengehörige Commits gebündelt sind.
 
 
 
