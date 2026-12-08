@@ -121,7 +121,7 @@ Szenario 8 - Fragen:
 Nicht committete Änderungen (egal ob im wd oder in der Staging Area) können im Stash zwischengespeichert werden. Änderungen gehen nicht verloren.
 
 8.2 Wann ist Stashing sinnvoll?
-Für Szenarien, wie in dieser hier
+Für Situationen, wie in diesem Szenario hier.
 
 8.3 Unterschied zwischen git stash apply und git stash pop
 
@@ -130,6 +130,14 @@ git stash pop: Löscht den Eintrag in stash und packt sie wieder in die Staging 
 
 Szenario 9 - Fragen:
 
+9.1 Unterschied zwischen lokalem und Remote-Repository
+Remote-Repository liegt auf einem externen Server. Dien als zusätzliche Absicherung und Austauschpunkt für untersch. Software Entwickler in einem Projekt.
 
+9.2 Unterschied zwischen git fetch und git pull
 
+git fetch: Lädt neue Commits aus dem Server (Remote Repository) herunter, ändert aber nichts an wd oder meiner branch.
+git pull: Zieht den letzten Commit aus dem Server (Remote Repository) in meinen lokalen Rechner und übernimmt sie gleich in die aktuelle Branch.
 
+9.3 Was passiert bei git push?
+
+Neue commits werden in das Remote Repository hochgeladen bzw. direkt gemerged. Wenn das Remote-Repository neue commits hat, die ich lokal (wd oder in meiner branch) nicht habe, muss ich zuerst einen pull ausführen, danach einen push.
