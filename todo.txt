@@ -1,8 +1,8 @@
 Szenario 1:
 
-Einkaufen gehen
-Hausübung abgeben
-Zahnarzttermin vereinbaren
+[hoch] Einkaufen gehen
+[hoch] Hausübung abgeben
+[mittel]Zahnarzttermin vereinbaren
 
 Szenario 2:
 
