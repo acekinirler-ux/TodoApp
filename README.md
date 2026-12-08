@@ -101,5 +101,17 @@ Manuell ändern
 
 Szenario 7 - Fragen:
 
+7.1 Wie funktioniert git revert?
+Die Änderungen eines bestimmten Commits (in unserem Fall der letzte COmmit) werden in umgekehrter Reihenfolge auf aktuellen Stand angewendet. Das bedeutet: Neuer Stand - alter Commit.
+
+7.2 Warum wird beim Revert ein neuer Commit erzeugt?
+Weil ein git revert im Grunde genommen auch eine Änderung ist.
+
+7.3 Unterschied zwischen git revert und git reset?
+
+git revert: Neuer Commit wird erstellt. Eine "Aufhebung" einer alten Änderung wird sozusagen als ein neuer Commit behandelt. Die Historie belibt dennoch erhalten. Somit ist diese Variante sicher für bereits veröffentlichte Commits.
+
+git reset: 
+Spult die Zeit mehr oder weniger bis zum gewünschten Commit zurück. Dadurch existieren ggf. alle Commits nach dem gewünschten Commit nicht mehr. Git reset verändert somit die Historie.
 
 
