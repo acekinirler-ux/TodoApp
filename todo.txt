@@ -8,3 +8,4 @@ Szenario 2:
 
 Klausur vorbereiten
 Klausur lernen
+Aufgabe aus Remote Repository Github ergänzt
